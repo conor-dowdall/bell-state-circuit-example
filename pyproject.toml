@@ -1,0 +1,27 @@
+[project]
+name = "qkd"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Conor Dowdall", email = "conordowdallmail@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pylatexenc>=2.11",
+    "qiskit>=2.6.3",
+    "qiskit-aer>=0.18.4",
+]
+
+[project.scripts]
+qkd = "qkd:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
